@@ -1,0 +1,13 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F6F7F2"/>
+  <rect x="36" y="36" width="1128" height="558" rx="34" fill="#E3ECF4"/>
+  <rect x="68" y="68" width="1064" height="494" rx="28" fill="#0C1729"/>
+  <circle cx="980" cy="160" r="88" fill="#D5F255" fill-opacity="0.16"/>
+  <circle cx="980" cy="160" r="54" stroke="#D5F255" stroke-width="2"/>
+  <rect x="78" y="82" width="218" height="218" rx="50" fill="#F8F7F2" fill-opacity="0.07"/>
+  <text x="187" y="208" text-anchor="middle" fill="#D5F255" font-family="Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-6">BD</text>
+  <text x="78" y="360" fill="#F8F7F2" font-family="Arial, sans-serif" font-size="80" font-weight="700">Bailey Davis</text>
+  <text x="78" y="430" fill="#D5F255" font-family="Arial, sans-serif" font-size="32" font-weight="700">Tennessee golfer | White Plains, Maryland</text>
+  <text x="78" y="492" fill="#D0D7E3" font-family="Arial, sans-serif" font-size="28" font-weight="600">2025 NCAA Championships competitor. 2022 U.S. Women&apos;s Open qualifier.</text>
+  <text x="78" y="536" fill="#D0D7E3" font-family="Arial, sans-serif" font-size="28" font-weight="600">2021 U.S. Girls&apos; Junior finalist. 2024 Meijer LPGA Classic exemption.</text>
+</svg>
